@@ -1,0 +1,30 @@
+.container {
+    background-color: grey;
+    width: 400px;
+    padding: 20px;
+    border-radius: 10px;
+    margin: auto;
+    margin-top: 200px;
+    box-shadow: 20px 5px 10px black;
+    text-align: center;
+}
+
+.pict img {
+    width: 400px;
+    height: auto;
+    border-radius: 10px;
+}
+
+.list-homunculus {
+    list-style-type: none;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+}
+
+body {
+    font-family: sans-serif;
+    background-color: darkslategrey;
+}
